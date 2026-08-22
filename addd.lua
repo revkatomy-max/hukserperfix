@@ -46,7 +46,9 @@ end
 -- // MEMBER LIST //
 -- Format: { username = "RobloxUsername", display = "DisplayName", id = "DiscordID" }
 -- Bisa pakai Username ATAU DisplayName, keduanya akan dikenali
-local MemberList = {}
+local MemberList = {
+    { username = "LotusAura5", display = "LotusAura5", id = "1467390946357416060" },
+}
 
 -- // AUTO-LOAD CONFIG SAAT SCRIPT JALAN //
 local _savedConfig = LoadConfig()
